@@ -611,5 +611,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-11-24T04:39:47.958Z"
+  },
+  {
+    "folderId": "leetcode/2161-partition-array-according-to-given-pivot",
+    "frontendId": "2161",
+    "title": "Partition Array According to Given Pivot",
+    "slug": "partition-array-according-to-given-pivot",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Two Pointers",
+      "Simulation"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-11-30T17:17:05.042Z"
   }
 ]

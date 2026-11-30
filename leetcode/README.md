@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**42** problems solved — 18 Easy · 24 Medium · 0 Hard
+**43** problems solved — 18 Easy · 25 Medium · 0 Hard
 
 ## Contents
 
@@ -56,6 +56,7 @@
 | 1672 | [Richest Customer Wealth](1672-richest-customer-wealth/README.md) | Easy | Array, Matrix |
 | 1768 | [Merge Strings Alternately](1768-merge-strings-alternately/README.md) | Easy | Two Pointers, String |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Easy | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
+| 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/README.md) | Medium | Array, Two Pointers, Simulation |
 
 ## By Difficulty
 
@@ -82,7 +83,7 @@
 | 1768 | [Merge Strings Alternately](1768-merge-strings-alternately/README.md) | Two Pointers, String |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (24)
+### Medium (25)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -110,6 +111,7 @@
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 | 0560 | [Subarray Sum Equals K](0560-subarray-sum-equals-k/README.md) | Array, Hash Table, Prefix Sum |
 | 0912 | [Sort an Array](0912-sort-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Merge Sort, Bucket Sort, Radix Sort, Counting Sort |
+| 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/README.md) | Array, Two Pointers, Simulation |
 
 ### Hard (0)
 
@@ -127,7 +129,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Array (29)</summary>
+<summary>Array (30)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -160,6 +162,7 @@ _No problems solved yet._
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0912 | [Sort an Array](0912-sort-an-array/README.md) | Medium |
 | 1672 | [Richest Customer Wealth](1672-richest-customer-wealth/README.md) | Easy |
+| 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/README.md) | Medium |
 
 </details>
 
@@ -493,6 +496,15 @@ _No problems solved yet._
 </details>
 
 <details>
+<summary>Simulation (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/README.md) | Medium |
+
+</details>
+
+<details>
 <summary>Sorting (9)</summary>
 
 | # | Title | Difficulty |
@@ -548,7 +560,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Two Pointers (13)</summary>
+<summary>Two Pointers (14)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -565,6 +577,7 @@ _No problems solved yet._
 | 0344 | [Reverse String](0344-reverse-string/README.md) | Easy |
 | 0680 | [Valid Palindrome II](0680-valid-palindrome-ii/README.md) | Easy |
 | 1768 | [Merge Strings Alternately](1768-merge-strings-alternately/README.md) | Easy |
+| 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/README.md) | Medium |
 
 </details>
 
@@ -583,7 +596,7 @@ _No problems solved yet._
 ## By Language
 
 <details>
-<summary>python3 (42)</summary>
+<summary>python3 (43)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -629,6 +642,7 @@ _No problems solved yet._
 | 1672 | [Richest Customer Wealth](1672-richest-customer-wealth/README.md) | Easy |
 | 1768 | [Merge Strings Alternately](1768-merge-strings-alternately/README.md) | Easy |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Easy |
+| 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/README.md) | Medium |
 
 </details>
 
@@ -636,6 +650,7 @@ _No problems solved yet._
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/README.md) | Medium | 2026-11-30 |
 | 0011 | [Container With Most Water](0011-container-with-most-water/README.md) | Medium | 2026-11-24 |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium | 2026-11-24 |
 | 0018 | [4Sum](0018-4sum/README.md) | Medium | 2026-11-23 |
@@ -650,4 +665,3 @@ _No problems solved yet._
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium | 2026-11-16 |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | 2026-11-16 |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | 2026-11-16 |
-| 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium | 2026-11-14 |

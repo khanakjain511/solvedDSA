@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "2265",
+  "frontendId": "2161",
+  "title": "Partition Array According to Given Pivot",
+  "slug": "partition-array-according-to-given-pivot",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Two Pointers",
+    "Simulation"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "25 ms",
+  "memory": "33.5 MB",
+  "submissionId": "2206632331",
+  "acceptedAt": "2026-11-30T17:17:05.042Z",
+  "updatedAt": "2026-11-30T17:17:06.137Z",
+  "url": "https://leetcode.com/problems/partition-array-according-to-given-pivot/",
+  "version": 1
+}
