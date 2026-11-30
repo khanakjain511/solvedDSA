@@ -1,5 +1,5 @@
 # Runtime: 0 ms
-# Memory: 19.3 MB
+# Memory: 19.2 MB
 
 class Solution:
     def sortColors(self, nums: list[int]) -> None:
@@ -11,10 +11,12 @@ class Solution:
         while mid <= high:
             if nums[mid] == 0:
                 nums[low], nums[mid] = nums[mid], nums[low]
-                low += 1
-                mid += 1
+                low+=1
+                mid+=1
+            
             elif nums[mid] == 1:
-                mid += 1
-            else:  # nums[mid] == 2
+                mid +=1
+            
+            else:
                 nums[mid], nums[high] = nums[high], nums[mid]
                 high -= 1

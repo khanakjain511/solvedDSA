@@ -650,6 +650,7 @@ _No problems solved yet._
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0075 | [Sort Colors](0075-sort-colors/README.md) | Medium | 2026-11-30 |
 | 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/README.md) | Medium | 2026-11-30 |
 | 0011 | [Container With Most Water](0011-container-with-most-water/README.md) | Medium | 2026-11-24 |
 | 0189 | [Rotate Array](0189-rotate-array/README.md) | Medium | 2026-11-24 |
@@ -664,4 +665,3 @@ _No problems solved yet._
 | 0344 | [Reverse String](0344-reverse-string/README.md) | Easy | 2026-11-16 |
 | 0229 | [Majority Element II](0229-majority-element-ii/README.md) | Medium | 2026-11-16 |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | 2026-11-16 |
-| 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | 2026-11-16 |

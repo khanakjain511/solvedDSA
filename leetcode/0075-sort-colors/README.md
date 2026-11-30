@@ -7,8 +7,8 @@
 | Field | Value |
 | --- | --- |
 | Runtime | 0 ms |
-| Memory | 19.3 MB |
-| Submission Date | 2026-11-11T18:14:08.619Z |
+| Memory | 19.2 MB |
+| Submission Date | 2026-11-30T17:26:07.995Z |
 | Platform | leetcode |
 
 ## Problem Statement
@@ -79,11 +79,13 @@ class Solution:
         while mid <= high:
             if nums[mid] == 0:
                 nums[low], nums[mid] = nums[mid], nums[low]
-                low += 1
-                mid += 1
+                low+=1
+                mid+=1
+            
             elif nums[mid] == 1:
-                mid += 1
-            else:  # nums[mid] == 2
+                mid +=1
+            
+            else:
                 nums[mid], nums[high] = nums[high], nums[mid]
                 high -= 1
 ```
